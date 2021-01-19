@@ -3,7 +3,7 @@ This project is to create springboot application with rest API's and deploy it o
 Steps: 
 * Create GCP Compute engine - VM instance
 * Crete springboot application to upload and download the files
-Rightclick on Package explorer -> New -> Other -> Maven Project - 
+Rightclick on Package explorer -> New -> Other -> Maven Project -> maven-archetype-quickstart -> enter the 'Group Id' and 'Artifact Id'
 * Create authorization
 * Create DNS and external IP configuration
 * Create client and server certificates
